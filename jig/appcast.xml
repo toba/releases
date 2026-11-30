@@ -1170,5 +1170,13 @@
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/toba/releases/releases/download/jig-5.12.0/Jig-5.12.0.zip" type="application/octet-stream" sparkle:edSignature="rh8QHyvN+6T3AbblrGmB6OcmNZsEeRja1c9DbVas0Tv/ah6sjynT2Af3sY+zmqv0dC3t1T3+T6Vp5kv/sj1KDw==" length="35490650" />
         </item>
+        <item>
+            <title>Jig 5.13.0</title>
+            <pubDate>Mon, 30 Nov 2026 05:44:53 +0000</pubDate>
+            <sparkle:version>5.13.0</sparkle:version>
+            <sparkle:shortVersionString>5.13.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/jig-5.13.0/Jig-5.13.0.zip" type="application/octet-stream" sparkle:edSignature="Jsl4Rl8H/i9k8QPnrjIiEreAwkbBnq0XVuaipGVbBfTkf0wplnefzoXMI6jObEx8o4G41cUp6GA84nkX+UjfBQ==" length="35503546" />
+        </item>
     </channel>
 </rss>
