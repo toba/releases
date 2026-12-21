@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>Drawbo</title>
+        <item>
+            <title>Drawbo 0.65.0</title>
+            <pubDate>Mon, 21 Dec 2026 07:19:15 +0000</pubDate>
+            <sparkle:version>0.65.0</sparkle:version>
+            <sparkle:shortVersionString>0.65.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/drawbo-0.65.0/Drawbo-0.65.0.zip" type="application/octet-stream" sparkle:edSignature="ccmJswOGbmeb2nZMC673MqeNJv4xfc8MN6l3G3vjZrjV6sJsqv1rchTvXMJeykCLduIt0p8ekc3Ziyvz60//Bg==" length="24602807" />
+        </item>
+    </channel>
+</rss>
