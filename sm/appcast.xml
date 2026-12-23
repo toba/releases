@@ -18,5 +18,13 @@
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/toba/releases/releases/download/sm-4.96.1/sm-4.96.1.zip" type="application/octet-stream" sparkle:edSignature="1fV9cIVkveV2rVqIyJmAkicJeuoUuRbCIO/EtYnoaYBIMxZv/uYKl7f1qXNfhDQHAbJ24VyUSqDAylNx9cFIDw==" length="9847079" />
         </item>
+        <item>
+            <title>Swiftiomatic 4.96.2</title>
+            <pubDate>Wed, 23 Dec 2026 00:03:44 +0000</pubDate>
+            <sparkle:version>4.96.2</sparkle:version>
+            <sparkle:shortVersionString>4.96.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/sm-4.96.2/sm-4.96.2.zip" type="application/octet-stream" sparkle:edSignature="RiNfMGWrqxKkS9+uG3BXIwiNHneyzbO8Uhfgcl+bCGvBDjNgvOi36srxTziIPjFKgwoLM/lCu1nj3TFVp26bDw==" length="9847564" />
+        </item>
     </channel>
 </rss>
