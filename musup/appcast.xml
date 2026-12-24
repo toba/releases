@@ -26,5 +26,13 @@
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/toba/releases/releases/download/musup-0.85.0/Musup-0.85.0.zip" type="application/octet-stream" sparkle:edSignature="he+uXKXCTBt7lCC5AZ3p516ulilhH+ET2YuEE3ewhAHw4j7pQ39ntzNCKpWlhTTE22rS5LyjQE4LY3OyhCLhCw==" length="46294806" />
         </item>
+        <item>
+            <title>Musup 0.85.2</title>
+            <pubDate>Thu, 24 Dec 2026 20:52:54 +0000</pubDate>
+            <sparkle:version>0.85.2</sparkle:version>
+            <sparkle:shortVersionString>0.85.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/musup-0.85.2/Musup-0.85.2.zip" type="application/octet-stream" sparkle:edSignature="nz42lkkGPCQJyaSLF4rGryJG/BRk4tAipgIIxHWqVExkBM2z0EaWIcAkgrY6KPWRsYwTAUaHIP0KwRTvhYiGBQ==" length="46464879" />
+        </item>
     </channel>
 </rss>
