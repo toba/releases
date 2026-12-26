@@ -106,5 +106,13 @@
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/toba/releases/releases/download/manyhats-0.8.3/ManyHats-0.8.3.zip" type="application/octet-stream" sparkle:edSignature="5SAS36oExQX55SZ3Jt3nOtPWe/jzaATFYq5ylH+Q1zPSKkE5NwfpWx7Tg3o46DW1nRYYVLCSym7wQ1OUBnQ+Cg==" length="19129225" />
         </item>
+        <item>
+            <title>ManyHats 0.8.4</title>
+            <pubDate>Sat, 26 Dec 2026 22:34:43 +0000</pubDate>
+            <sparkle:version>0.8.4</sparkle:version>
+            <sparkle:shortVersionString>0.8.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/manyhats-0.8.4/ManyHats-0.8.4.zip" type="application/octet-stream" sparkle:edSignature="vntVfwT8Q3FZunJ5LHhaIiUtHektq/a2xLvW2PcyrZTR0oVkQru4GihzA1myRAYSORjdMRws5wab0PwGQrJDDg==" length="20053589" />
+        </item>
     </channel>
 </rss>
