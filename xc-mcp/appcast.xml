@@ -98,5 +98,13 @@
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/toba/releases/releases/download/xc-mcp-4.36.0/xc-mcp-4.36.0.zip" type="application/octet-stream" sparkle:edSignature="2X0IwDqoHEq2nq51zxBJxdJ392OovcEhVDr6lP9fi4r6yXsV1yrTpcf/k+R2hj3DbP0PldP7AYScy97FOtsYCA==" length="7959904" />
         </item>
+        <item>
+            <title>xc-mcp 4.37.0</title>
+            <pubDate>Sun, 27 Dec 2026 02:21:50 +0000</pubDate>
+            <sparkle:version>4.37.0</sparkle:version>
+            <sparkle:shortVersionString>4.37.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/xc-mcp-4.37.0/xc-mcp-4.37.0.zip" type="application/octet-stream" sparkle:edSignature="Y4FIKLo1kcKeeowFET9RejDS1GNeVvPmYqQbcrSpMLtdwE3FFo/swK3clMtKsku9AvdE2qwYO4DO8DEZQaZKBA==" length="7996465" />
+        </item>
     </channel>
 </rss>
