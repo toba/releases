@@ -1634,5 +1634,13 @@
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/toba/releases/releases/download/jig-5.64.1/Jig-5.64.1.zip" type="application/octet-stream" sparkle:edSignature="ppcoVL/A/Qp5FKjzZsHp3xxaitdogPghQZDkqQf+CgvYDipe4tJrbBEFBsXWzCRVun4q/liZYaxCGCwGGuY0Bw==" length="41895966" />
         </item>
+        <item>
+            <title>Jig 5.64.2</title>
+            <pubDate>Mon, 28 Dec 2026 00:28:29 +0000</pubDate>
+            <sparkle:version>5.64.2</sparkle:version>
+            <sparkle:shortVersionString>5.64.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/jig-5.64.2/Jig-5.64.2.zip" type="application/octet-stream" sparkle:edSignature="XOS3x2e+W/ETuNRxiLojixIU8hFIn9OV03MemHMTHYsqhrIX2WirR/31qGcVIV/JmuvAvwhf2V9X3ICCkrJwDg==" length="41897683" />
+        </item>
     </channel>
 </rss>
