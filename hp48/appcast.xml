@@ -18,5 +18,13 @@
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/toba/releases/releases/download/hp48-0.16.0/HP48-0.16.0.zip" type="application/octet-stream" sparkle:edSignature="GIDZchGqcirgEtDLr7AZ3FOknK5oYIkHz+5YS/4pov8/ioQy/udvJWF4vHuDaPHl5SjsCgHjrjzVCzCHfUX8Bw==" length="42250981" />
         </item>
+        <item>
+            <title>HP 48 0.16.2</title>
+            <pubDate>Mon, 28 Dec 2026 23:04:20 +0000</pubDate>
+            <sparkle:version>0.16.2</sparkle:version>
+            <sparkle:shortVersionString>0.16.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/hp48-0.16.2/HP48-0.16.2.zip" type="application/octet-stream" sparkle:edSignature="gnHel6ZGtHdwvNyGhxXOjZ1gE7gR7axaOaaMHksoryhCTw2rbpZDGJ/hZ3tZAfmKXqUM4qMNefxLA3CInGRiDA==" length="42257254" />
+        </item>
     </channel>
 </rss>
