@@ -50,5 +50,13 @@
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/toba/releases/releases/download/lowroad-0.37.0/LowRoad-0.37.0.zip" type="application/octet-stream" sparkle:edSignature="ecCC6/2K1iYn8rCA6DwfPglNFnX0p4IVehZCNbz3qazLe5+TI4P+qaEMn1SmkNfLOoX9CHCDe1UKW4ZfCA+rCw==" length="48973707" />
         </item>
+        <item>
+            <title>LowRoad 0.38.0</title>
+            <pubDate>Tue, 29 Dec 2026 07:56:27 +0000</pubDate>
+            <sparkle:version>0.38.0</sparkle:version>
+            <sparkle:shortVersionString>0.38.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/lowroad-0.38.0/LowRoad-0.38.0.zip" type="application/octet-stream" sparkle:edSignature="S2zZi5gAgcE9Z0GnFAiiD2HSEzUcO6x0BS7571HNcrU3yXwyGwmprFyaSJDUANE4NU1/gnP5ivRmOXk7IwQhAA==" length="49000646" />
+        </item>
     </channel>
 </rss>
