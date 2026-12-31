@@ -106,5 +106,13 @@
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/toba/releases/releases/download/drawbo-0.75.2/Drawbo-0.75.2.zip" type="application/octet-stream" sparkle:edSignature="fPYfLHwhqxOpxZM1zg+rvs+x1HmRc1ch/wgMNbNUucUCNVrkfJLVgoZoE67sXwTDCBDZQo5iqAugN5+xTnSOAA==" length="55098252" />
         </item>
+        <item>
+            <title>Drawbo 0.76.0</title>
+            <pubDate>Thu, 31 Dec 2026 23:08:38 +0000</pubDate>
+            <sparkle:version>0.76.0</sparkle:version>
+            <sparkle:shortVersionString>0.76.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/toba/releases/releases/download/drawbo-0.76.0/Drawbo-0.76.0.zip" type="application/octet-stream" sparkle:edSignature="QNKu3/RiPYUoX6NwSYjERZ3CZRx1aa6OYVGUJkIS82IbWQlTMtwH4WJWyOPdEXmNBCMmroMyBtSM9x/j00hfBQ==" length="55097057" />
+        </item>
     </channel>
 </rss>
